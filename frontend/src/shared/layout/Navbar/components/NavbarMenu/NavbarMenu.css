@@ -1,0 +1,98 @@
+.navbar-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  position: relative;
+}
+
+.navbar-bottom::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #e5e5e5;
+  z-index: 1;
+}
+
+.menu-item {
+  cursor: pointer;
+  font-family: "GT America", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 18px;
+  color: #1e372f;
+  margin: 0 2px;
+  transition: color 0.3s !important;
+  position: relative;
+  text-decoration: none !important;
+  padding: 17px 20px;
+  letter-spacing: 1px;
+  display: inline-block;
+  vertical-align: top;
+  overflow: hidden;
+}
+
+.navbar-bottom a {
+  text-decoration: none !important;
+  color: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.menu-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  height: 3px;
+  width: 100%;
+  background: #0a0b0a;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.menu-item:hover {
+  color: #a09b9b;
+}
+
+.menu-item:hover::after,
+.menu-item.active::after {
+  transform: scaleX(1);
+}
+
+.menu-item.active {
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .navbar-bottom {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #f9f9f9;
+    width: 100%;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    border-top: 1px solid #e5e5e5;
+    z-index: 1000;
+    padding: 20px 0;
+  }
+
+  .navbar-bottom.open {
+    display: flex;
+  }
+
+  .menu-item {
+    margin: 5px 0;
+    padding: 10px 20px;
+  }
+}

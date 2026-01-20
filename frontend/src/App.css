@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.App {
+  min-height: 100vh;
+}
+
+
+.App {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background-color: #fff;
+  color: #333;
+  padding-bottom: 40px;
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

@@ -1,0 +1,9 @@
+/* Styles for PetsDropdown component (dedicated) */
+.pets-dropdown-root { width:100vw; margin:0; padding:0; }
+.pets-dropdown-inner { width:100%; padding:0 50px; box-sizing:border-box; display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; }
+.pets-dropdown-col { flex:1; min-width:300px; }
+.pets-dropdown-col.first { min-width:350px; }
+.pets-dropdown-title, .pets-dropdown-link, .pets-dropdown-list { font-family: "GT America", sans-serif; font-weight:400; font-size:13px; line-height:14px; color:#1e372f; text-align:left; }
+.pets-dropdown-images { flex:1.5; display:flex; flex-direction:column; align-items:center; text-align:center; }
+.pets-dropdown-image-box { height:200px; width:100%; max-width:420px; }
+.pets-dropdown-image-box img { object-fit:cover; }

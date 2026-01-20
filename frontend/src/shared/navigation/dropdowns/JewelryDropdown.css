@@ -1,0 +1,9 @@
+/* Styles for JewelryDropdown component (dedicated) */
+.jewelry-dropdown-root { width:100vw; margin:0; padding:0; }
+.jewelry-dropdown-inner { width:100%; padding:0 50px; box-sizing:border-box; display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; }
+.jewelry-dropdown-col { flex:1; min-width:300px; }
+.jewelry-dropdown-col.first { min-width:350px; }
+.jewelry-dropdown-title, .jewelry-dropdown-link, .jewelry-dropdown-list { font-family: "GT America", sans-serif; font-weight:400; font-size:13px; line-height:14px; color:#1e372f; text-align:left; }
+.jewelry-dropdown-images { flex:1.5; display:flex; flex-direction:column; align-items:center; text-align:center; }
+.jewelry-dropdown-image-box { height:400px; width:100%; max-width:420px; margin-bottom:15px; }
+.jewelry-dropdown-image-box img { object-fit:cover; }

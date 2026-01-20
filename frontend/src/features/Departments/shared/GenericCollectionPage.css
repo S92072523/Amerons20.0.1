@@ -1,0 +1,20 @@
+.collection-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* Add padding only where needed */
+.product-grid {
+    padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+    .collection-page {
+        padding: 0;
+    }
+
+    .product-grid {
+        padding: 0 15px;
+    }
+}

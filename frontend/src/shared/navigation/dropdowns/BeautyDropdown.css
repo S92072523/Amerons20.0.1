@@ -1,0 +1,10 @@
+/* Styles for BeautyDropdown component (dedicated) */
+.beauty-dropdown-root { width:100vw; margin:0; padding:0; }
+.beauty-dropdown-inner { width:100%; padding:0 50px; box-sizing:border-box; display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; }
+.beauty-dropdown-col { flex:1; min-width:300px; }
+.beauty-dropdown-col.first { min-width:350px; }
+.beauty-dropdown-title, .beauty-dropdown-link, .beauty-dropdown-list { font-family: "GT America", sans-serif; font-weight:400; font-size:13px; line-height:14px; color:#1e372f; text-align:left; }
+.beauty-dropdown-images { flex:2; display:flex; gap:30px; justify-content:flex-start; }
+.beauty-dropdown-image-container { flex:1; }
+.beauty-dropdown-image-box { height:400px; }
+.beauty-dropdown-image-box img { object-fit:cover; }

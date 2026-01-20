@@ -1,0 +1,48 @@
+/* Styles for WomenDropdown component (dedicated) */
+.women-dropdown-root {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+.women-dropdown-inner {
+  width: 100%;
+  padding: 0 50px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.women-dropdown-col {
+  flex: 1;
+  min-width: 300px;
+}
+.women-dropdown-col.first {
+  min-width: 350px;
+}
+.women-dropdown-title,
+.women-dropdown-link,
+.women-dropdown-list {
+  font-family: "GT America", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 14px;
+  color: #1e372f;
+  text-align: left;
+}
+.women-dropdown-images {
+  flex: 2;
+  display: flex;
+  gap: 30px;
+  justify-content: flex-start;
+}
+.women-dropdown-image-container {
+  flex: 1;
+}
+.women-dropdown-image-box {
+  height: 400px;
+}
+.women-dropdown-image-box img {
+  object-fit: cover;
+}

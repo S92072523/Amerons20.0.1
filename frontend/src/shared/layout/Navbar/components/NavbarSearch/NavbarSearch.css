@@ -1,0 +1,115 @@
+.navbar-left {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 1;
+  margin-left: 80px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  position: relative;
+}
+
+.search-left-space {
+  width: 150px;
+  /* adjust left space */
+  height: 100%;
+  pointer-events: none;
+  /* do not trigger clicks */
+  display: block;
+  /* default visible */
+}
+
+.search-inner {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.search-inner.active {
+  border-bottom: 1px solid #000;
+  /* border only under clickable area */
+}
+
+.search-icon {
+  color: #222222;
+}
+
+.search-text {
+  font-family: "GT America", sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 11px;
+  line-height: 12px;
+  letter-spacing: 1px;
+  color: #222222;
+  transition: opacity 0.3s ease;
+  margin-top: 2px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  font-family: "GT America", sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 12px;
+  letter-spacing: 1px;
+  background: transparent;
+  color: #222222;
+  width: 160px;
+  transition: width 0.3s ease;
+}
+
+.search-input::placeholder {
+  color: #777;
+  font-weight: 400;
+  /* lighter placeholder */
+}
+
+@media (max-width: 992px) {
+  .navbar-left {
+    margin-left: 0;
+    /* Remove massive margin */
+    flex: 0 0 auto;
+    /* Don't take up all space */
+  }
+
+  .search-left-space {
+    display: none;
+    /* Hide the spacer on mobile */
+  }
+
+  .search-text {
+    display: none;
+    /* Hide the word 'SEARCH' to save space */
+  }
+
+  .search-input {
+    width: 100px;
+    /* Small input */
+    display: none;
+    /* Optional: Hide input by default and show on click, but for now let's just show icon if it's inactive? */
+  }
+
+  /* If search is NOT active, hide input, show icon. */
+  .search-inner:not(.active) .search-input {
+    display: none;
+  }
+
+  /* If active, show input */
+  .search-inner.active .search-input {
+    display: block;
+    width: 120px;
+    position: absolute;
+    left: 30px;
+    top: 0;
+    background: #fff;
+    z-index: 20;
+  }
+}

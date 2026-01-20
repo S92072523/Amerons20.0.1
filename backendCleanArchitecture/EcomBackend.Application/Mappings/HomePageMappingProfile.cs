@@ -1,0 +1,143 @@
+﻿using AutoMapper;
+using EcomBackend.Application.DTOs.Home;
+using EcomBackend.Application.DTOs.Catalog;
+using EcomBackend.Application.DTOs.System;
+using EcomBackend.Application.DTOs.Content;
+using EcomBackend.Application.DTOs.Security;
+using EcomBackend.Application.DTOs.Pricing;
+using EcomBackend.Application.DTOs.Inventory;
+using EcomBackend.Application.DTOs.Stores;
+using EcomBackend.Application.DTOs.Customers;
+using EcomBackend.Application.DTOs.Sales;
+using EcomBackend.Application.DTOs.Returns;
+using EcomBackend.Application.DTOs.Shipping;
+using EcomBackend.Application.DTOs.Payments;
+using EcomBackend.Application.DTOs.Marketing;
+using EcomBackend.Application.DTOs.Analytics;
+using EcomBackend.Application.DTOs.Operations;
+using EcomBackend.Domain.Entities.Home.SectionFive;
+using EcomBackend.Domain.Entities.Home.SectionFour;
+using EcomBackend.Domain.Entities.Home.SectionOne;
+using EcomBackend.Domain.Entities.Home.SectionSeven;
+using EcomBackend.Domain.Entities.Home.SectionSix;
+using EcomBackend.Domain.Entities.Home.SectionThree;
+using EcomBackend.Domain.Entities.Home.SectionTwo;
+using EcomBackend.Domain.Entities.Catalog;
+using EcomBackend.Domain.Entities.Core;
+using EcomBackend.Domain.Entities.Content;
+using EcomBackend.Domain.Entities.Security;
+using EcomBackend.Domain.Entities.Pricing;
+using EcomBackend.Domain.Entities.Inventory;
+using EcomBackend.Domain.Entities.Stores;
+using EcomBackend.Domain.Entities.Customers;
+using EcomBackend.Domain.Entities.Sales;
+using EcomBackend.Domain.Entities.Returns;
+using EcomBackend.Domain.Entities.Shipping;
+using EcomBackend.Domain.Entities.Payments;
+using EcomBackend.Domain.Entities.Marketing;
+using EcomBackend.Domain.Entities.Analytics;
+using EcomBackend.Domain.Entities.Operations;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EcomBackend.Application.Mappings
+{
+    public class HomePageMappingProfile : Profile
+    {
+        public HomePageMappingProfile()
+        {
+            CreateMap<SectionOne, SectionOneDto>().ReverseMap();
+            CreateMap<SectionTwo, SectionTwoDto>().ReverseMap();
+            CreateMap<SectionThree, SectionThreeDto>().ReverseMap();
+            CreateMap<SectionFour, SectionFourDto>().ReverseMap();
+            CreateMap<SectionFive, SectionFiveDto>().ReverseMap();
+            CreateMap<SectionSix, SectionSixDto>().ReverseMap();
+            CreateMap<SectionSeven, SectionSevenDto>().ReverseMap();
+            CreateMap<DepartmentProduct, DepartmentProductDto>()
+                .ForMember(d => d.Id, o => o.MapFrom(s => s.ProductId))
+                .ReverseMap();
+            CreateMap<DepartmentVariant, DepartmentVariantDto>().ReverseMap();
+            CreateMap<ProductMediaAsset, ProductMediaAssetDto>().ReverseMap();
+            CreateMap<Organization, OrganizationDto>().ReverseMap();
+            CreateMap<User, UserDto>().ReverseMap();
+            CreateMap<Department, DepartmentDto>().ReverseMap();
+            CreateMap<Product, ProductDto>().ReverseMap();
+            CreateMap<ProductType, ProductTypeDto>().ReverseMap();
+            CreateMap<Category, CategoryDto>().ReverseMap();
+            CreateMap<ProductVariant, ProductVariantDto>().ReverseMap();
+            CreateMap<ProductBundle, ProductBundleDto>().ReverseMap();
+            CreateMap<ProductBundleItem, ProductBundleItemDto>().ReverseMap();
+            CreateMap<ProductMedia, ProductMediaDto>().ReverseMap();
+            CreateMap<ProductSupplier, ProductSupplierDto>().ReverseMap();
+            CreateMap<ProductAttributeDefinition, ProductAttributeDefinitionDto>().ReverseMap();
+            CreateMap<ProductAttributeValue, ProductAttributeValueDto>().ReverseMap();
+            CreateMap<ProductTag, ProductTagDto>().ReverseMap();
+            CreateMap<Collection, CollectionDto>().ReverseMap();
+            CreateMap<CollectionProduct, CollectionProductDto>().ReverseMap();
+            CreateMap<ProductCategoryPlacement, ProductCategoryPlacementDto>().ReverseMap();
+            CreateMap<Role, RoleDto>().ReverseMap();
+            CreateMap<PriceList, PriceListDto>().ReverseMap();
+            CreateMap<PriceListItem, PriceListItemDto>().ReverseMap();
+            CreateMap<Promotion, PromotionDto>().ReverseMap();
+            CreateMap<TaxCategory, TaxCategoryDto>().ReverseMap();
+            CreateMap<Warehouse, WarehouseDto>().ReverseMap();
+            CreateMap<StoreLocation, StoreLocationDto>().ReverseMap();
+            CreateMap<StockItem, StockItemDto>().ReverseMap();
+            CreateMap<InventoryReservation, InventoryReservationDto>().ReverseMap();
+            CreateMap<LotStockItem, LotStockItemDto>().ReverseMap();
+            CreateMap<Lot, LotDto>().ReverseMap();
+            CreateMap<StoreHour, StoreHourDto>().ReverseMap();
+            CreateMap<CustomerAccount, CustomerAccountDto>().ReverseMap();
+            CreateMap<CustomerAddress, CustomerAddressDto>().ReverseMap();
+            CreateMap<CustomerList, CustomerListDto>().ReverseMap();
+            CreateMap<CustomerListItem, CustomerListItemDto>().ReverseMap();
+            CreateMap<Order, OrderDto>().ReverseMap();
+            CreateMap<Cart, CartDto>().ReverseMap();
+            CreateMap<ReturnRequest, ReturnRequestDto>().ReverseMap();
+            CreateMap<ReturnRequestItem, ReturnRequestItemDto>().ReverseMap();
+                CreateMap<Warranty, WarrantyDto>().ReverseMap();
+            CreateMap<ShippingCarrier, ShippingCarrierDto>().ReverseMap();
+            CreateMap<ShippingChargeType, ShippingChargeTypeDto>().ReverseMap();
+            CreateMap<ShipmentCharge, ShipmentChargeDto>().ReverseMap();
+            CreateMap<ShipmentExportDocument, ShipmentExportDocumentDto>().ReverseMap();
+            CreateMap<ShipmentItem, ShipmentItemDto>().ReverseMap();
+            CreateMap<ShipmentItemLot, ShipmentItemLotDto>().ReverseMap();
+            CreateMap<ShippingRateQuote, ShippingRateQuoteDto>().ReverseMap();
+            CreateMap<ShippingRateQuoteCharge, ShippingRateQuoteChargeDto>().ReverseMap();
+            CreateMap<DeliveryWindow, DeliveryWindowDto>().ReverseMap();
+            CreateMap<Shipment, ShipmentDto>().ReverseMap();
+            CreateMap<PaymentTransaction, PaymentTransactionDto>().ReverseMap();
+            CreateMap<GiftCard, GiftCardDto>().ReverseMap();
+            CreateMap<CustomerSegment, CustomerSegmentDto>().ReverseMap();
+            CreateMap<SegmentMember, SegmentMemberDto>().ReverseMap();
+            CreateMap<Subscription, SubscriptionDto>().ReverseMap();
+            CreateMap<CartItem, CartItemDto>().ReverseMap();
+            CreateMap<OrderItem, OrderItemDto>().ReverseMap();
+            CreateMap<OrderStatusHistory, OrderStatusHistoryDto>().ReverseMap();
+            CreateMap<OrderPromotion, OrderPromotionDto>().ReverseMap();
+            CreateMap<Permission, PermissionDto>().ReverseMap();
+            CreateMap<RolePermission, RolePermissionDto>().ReverseMap();
+            CreateMap<AuditLog, AuditLogDto>().ReverseMap();
+            CreateMap<DocumentLink, DocumentLinkDto>().ReverseMap();
+            CreateMap<PromotionScope, PromotionScopeDto>().ReverseMap();
+            CreateMap<TaxCategoryProduct, TaxCategoryProductDto>().ReverseMap();
+            CreateMap<ErrorEvent, ErrorEventDto>().ReverseMap();
+            CreateMap<PerformanceEvent, PerformanceEventDto>().ReverseMap();
+            CreateMap<OutboxEvent, OutboxEventDto>().ReverseMap();
+            CreateMap<ProductRecall, ProductRecallDto>().ReverseMap();
+            CreateMap<RecallImpactedShipment, RecallImpactedShipmentDto>().ReverseMap();
+            CreateMap<DailyKpiSnapshot, DailyKpiSnapshotDto>().ReverseMap();
+            CreateMap<SessionEvent, SessionEventDto>().ReverseMap();
+            CreateMap<SearchEvent, SearchEventDto>().ReverseMap();
+            CreateMap<VisitEvent, VisitEventDto>().ReverseMap();
+            CreateMap<RecommendationAnalyticsEvent, RecommendationAnalyticsEventDto>().ReverseMap();
+            CreateMap<Experiment, ExperimentDto>().ReverseMap();
+            CreateMap<ExperimentVariant, ExperimentVariantDto>().ReverseMap();
+            CreateMap<ExperimentResult, ExperimentResultDto>().ReverseMap();
+        }
+
+    }
+}

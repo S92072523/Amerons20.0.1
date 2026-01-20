@@ -1,0 +1,107 @@
+{
+  "heroContent": {
+    "desktopImage": "https://row.velasca.com/cdn/shop/files/sett_2025_visual_top_hp_total_look.jpg?v=1758197390",
+    "mobileImage": "https://row.velasca.com/cdn/shop/files/sett_2025_visual_top_hp_total_look_mobile.jpg?v=1758197464",
+    "ctaText": "Discover all products",
+    "ctaLink": "https://row.velasca.com/collections/all-products"
+  },
+  "discoveryCategories": [
+    {
+      "title": "SHOES",
+      "image": "https://row.velasca.com/cdn/shop/files/ott2025_blocco_rimando_scarpe.jpg?v=1759481227",
+      "link": ""
+    },
+    {
+      "title": "CLOTHING",
+      "image": "https://row.velasca.com/cdn/shop/files/ott2025_blocco_rimando_abbigliamento.jpg?v=1759481176",
+      "link": ""
+    },
+    {
+      "title": "ACCESSORIES",
+      "image": "https://row.velasca.com/cdn/shop/files/ott2025_blocco_rimando_accessori.jpg?v=1759481177",
+      "link": ""
+    }
+  ],
+  "collectionSpotlights": [
+    {
+      "title": "F/W ’25 in the Dolomites",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/sett2025_rimando_campagna_ai25_dolomiti.jpg?v=1758198189"
+    },
+    {
+      "title": "Fall/Winter '25",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/sett_2025_rimando_lookbook_ai25.jpg?v=1758198392"
+    },
+    {
+      "title": "By the Amalfi Coast",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/lug_2025_rimando_estate_in_costiera.jpg?v=1753785867"
+    },
+    {
+      "title": "A trip to Apulia",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/lug_2025_rimando_campagna_pe25_puglia.jpg?v=1753785881"
+    },
+    {
+      "title": "P/E '25 Style Edit",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/lug_2025_rimando_lookbook_pe25.jpg?v=1753785899"
+    }
+  ],
+  "inspirationGrid": [
+    {
+      "title": "Lace-ups",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/ott_2025_blocco_1a_stringate_caffettee_n.jpg?v=1759930145"
+    },
+    {
+      "title": "Knitwear",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/ott_2025_blocco_1b_maglieria_fener_mgn254.png?v=1759930135"
+    },
+    {
+      "title": "Penny loafers",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/ott_2025_blocco_1c_penny_loafers_filom_tdmls.jpg?v=1759930146"
+    },
+    {
+      "title": "Pants",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/ott_2025_blocco_2a_pantaloni_millesimo_ed.jpg?v=1759930170"
+    },
+    {
+      "title": "Ankle boots",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/ott_2025_blocco_2b_polacchini_artista_tdms.jpg?v=1759930145"
+    },
+    {
+      "title": "Jackets",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/ott_2025_blocco_2c_giubbotti_taggia_pdpmbevls.jpg?v=1759930175"
+    }
+  ],
+  "highlightStories": [
+    {
+      "eyebrow": "Artisanal craftsmanship",
+      "title": "Made in Sri Lanka",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/lug_2025_blocco_made_in_italy.jpg?v=1756993701",
+      "reverse": false
+    },
+    {
+      "eyebrow": "Come visit us",
+      "title": "In store",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/lug2025_blocco_rimando_bottega.jpg?v=1753777114",
+      "reverse": true
+    },
+    {
+      "eyebrow": "Velasca",
+      "title": "For her",
+      "link": "",
+      "image": "https://row.velasca.com/cdn/shop/files/sett_2025_blocco_rimando_sito_donna.jpg?v=1758198539",
+      "external": true
+    }
+  ]
+}

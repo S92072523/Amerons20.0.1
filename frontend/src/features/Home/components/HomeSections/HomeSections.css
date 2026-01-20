@@ -1,0 +1,850 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;500;600&display=swap");
+
+/* ... Previous styles ... */
+/* I will rewrite the pertinent sections to avoid overwriting the whole file with 'previous styles' comment 
+   but since this tool replaces the whole file content, I must include EVERYTHING. 
+   I will use the content read previously and append/modify. 
+*/
+
+.highlight-stories {
+	/* full-bleed banners similar to reference */
+	display: block;
+	padding-left: 0;
+	padding-right: 0;
+	background: transparent;
+}
+
+.highlight-stories .section-inner {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+}
+
+/* Make the last highlight card shorter than the others and centered on wide viewports */
+.highlight-stories .section-inner {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+}
+
+.highlight-stories .section-inner .highlight-card {
+	width: 100%;
+}
+
+.highlight-stories .section-inner .highlight-card:last-child {
+	/* narrower width for the last card, centered */
+	width: min(80%, 1500px);
+	margin-left: auto;
+	margin-right: auto;
+	/* ensure the last card has no bottom spacing */
+	margin-bottom: 0;
+}
+
+@media (max-width: 1150px) {
+	.highlight-stories .section-inner .highlight-card:last-child {
+		width: 100%;
+		margin-left: 0;
+		margin-right: 0;
+	}
+}
+
+.highlight-card {
+	position: relative;
+	display: block;
+	border-radius: 0;
+	overflow: hidden;
+	text-decoration: none;
+	color: inherit;
+	margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.highlight-card__image {
+	width: 100%;
+	display: block;
+}
+
+.highlight-card__image img {
+	width: 100%;
+	/* increase height so highlight banners are taller and closer to the reference */
+	height: clamp(36rem, 65vh, 90vh);
+	object-fit: cover;
+	display: block;
+}
+
+/* Centered white overlay box with title */
+.highlight-card__body {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	background: #fff;
+	padding: 1.25rem 2.5rem;
+	border-radius: 6px;
+	text-align: center;
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+	z-index: 2;
+	min-width: 280px;
+}
+
+.highlight-card__body .eyebrow {
+	color: var(--velasca-warm-gray);
+	margin-bottom: 0.5rem;
+}
+
+.highlight-card__body h2 {
+	margin: 0;
+	font-family: "Playfair Display", serif;
+	font-weight: 400;
+	font-size: clamp(2rem, 4vw, 3.5rem);
+	color: var(--velasca-dark);
+}
+
+/* On smaller viewports stack content: show body below the image */
+@media (max-width: 1150px) {
+	.highlight-card__image img {
+		height: auto;
+	}
+
+	.highlight-card__body {
+		position: relative;
+		transform: none;
+		left: auto;
+		top: auto;
+		margin: 0;
+		padding: clamp(1rem, 3vw, 2rem);
+		box-shadow: none;
+		background: #fff;
+		border-radius: 16px;
+		max-width: 100%;
+	}
+}
+
+.hero-section picture {
+	display: block;
+	border-radius: 0 !important;
+	overflow: hidden;
+}
+
+.hero-section img {
+	width: 100%;
+	/* Increased height so hero is taller on large viewports */
+	height: clamp(40rem, 80vh, 90vh);
+	object-fit: cover;
+	border-radius: 0 !important;
+}
+
+.hero-cta {
+	position: absolute;
+	bottom: clamp(2rem, 6vw, 4rem);
+	left: 0;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.primary-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.9rem 2.6rem;
+	/* remove rounded corners for Velasca-like square button */
+	border-radius: 0;
+	background-color: transparent;
+	border: 1px solid rgba(255, 255, 255, 0.9);
+	font-weight: 600;
+	font-size: 0.78rem;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: #fff;
+	text-decoration: none;
+	transition: transform 200ms ease, border-color 200ms ease;
+}
+
+.primary-button:hover {
+	transform: translateY(-2px);
+	border-color: #fff;
+}
+
+.section-inner {
+	width: min(100%, var(--content-max-width));
+	margin: 0 auto;
+}
+
+.discovery,
+.inspiration,
+.collection-slider,
+.highlight-stories {
+	padding: var(--section-spacing) var(--container-padding);
+}
+
+/* Make discovery full-bleed horizontally and reduce its bottom spacing */
+.discovery {
+	padding-left: 0;
+	padding-right: 0;
+	padding-top: clamp(0.5rem, 4vw, 4.5rem);
+	padding-bottom: clamp(0.5rem, 5vw, 5rem);
+}
+
+/* Make inspiration full-bleed like discovery so visuals align edge-to-edge */
+.inspiration {
+	padding-left: calc(clamp(0.25rem, 1vw, 2rem) + 1px);
+	padding-right: calc(clamp(0.25rem, 1vw, 2rem) + 1px);
+}
+
+.collection-slider {
+	padding-left: 0;
+	padding-right: 0;
+	/* remove top gap so slider sits directly after discovery */
+	padding-top: 0;
+	/* small bottom spacing for separation */
+	padding-bottom: clamp(0.75rem, 2.5vw, 2rem);
+}
+
+.collection-slider .section-inner {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+}
+
+/* Make inspiration section use the same full-bleed inner container as discovery
+   so the grid spans wider across the viewport */
+.inspiration .section-inner {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	/* tighter horizontal padding to reduce side gaps */
+	padding-left: clamp(0.25rem, 1vw, 0.75rem);
+	padding-right: clamp(0.25rem, 1vw, 0.75rem);
+}
+
+/* Make discovery fill the viewport width while preserving horizontal padding */
+.discovery .section-inner {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	/* tighten horizontal padding to bring cards closer to the viewport edges
+	   add 1px to both sides per user request */
+	padding-left: calc(clamp(0.25rem, 1.5vw, 2rem) + 1px);
+	padding-right: calc(clamp(0.25rem, 1.5vw, 2rem) + 1px);
+}
+
+/* Make discovery section more like the reference: full-bleed feel
+   with tighter gaps and consistent card heights */
+.collection-card {
+	position: relative;
+	border-radius: 0;
+	flex: 0 0 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	isolation: isolate;
+}
+
+.collection-slider__frame .slider-dots {
+	position: static;
+	transform: none;
+	margin: 1rem auto 0;
+}
+
+.collection-card__pill {
+	/* Don't stretch across the whole card — keep it a centered pill */
+	display: inline-block;
+	width: auto;
+	max-width: 75%;
+	text-align: center;
+	letter-spacing: 0.18em;
+	margin: 0 auto;
+}
+
+.collection-card::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.65) 85%);
+	z-index: 0;
+}
+
+.collection-card.is-active {
+	transform: scale(1.01);
+}
+
+.collection-card__content {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+
+.collection-card__pill {
+	border: 1px solid rgba(255, 255, 255, 0.85);
+	padding: 0.85rem 2.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.3em;
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: #fff;
+	background: rgba(0, 0, 0, 0.25);
+	backdrop-filter: blur(6px);
+	transition: background 200ms ease, transform 200ms ease;
+	display: inline-block;
+	width: auto;
+}
+
+.collection-card:is(:hover, :focus-visible) .collection-card__pill,
+.collection-card.is-active .collection-card__pill {
+	background: rgba(0, 0, 0, 0.45);
+	transform: translateY(-2px);
+}
+
+.discovery-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.discovery-card {
+	display: flex;
+	flex-direction: column;
+	border-radius: 0;
+	overflow: hidden;
+	text-decoration: none;
+	color: inherit;
+	transition: transform 300ms ease;
+	background: #fff;
+}
+
+.discovery-card:hover {
+	transform: translateY(-4px);
+}
+
+.discovery-image {
+	width: 100%;
+	min-height: clamp(28rem, 45vh, 40rem);
+	overflow: hidden;
+}
+
+.discovery-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+}
+
+.discovery-caption {
+	padding: 1.25rem 1.5rem;
+	border-top: 1px solid var(--velasca-border);
+	background: #fff;
+	color: var(--velasca-dark);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.discovery-caption .eyebrow {
+	color: var(--velasca-warm-gray);
+	font-size: 0.8rem;
+	margin: 0 0 0.5rem 0;
+}
+
+.card-title-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+}
+
+.card-title-row h3 {
+	font-size: clamp(1.25rem, 2.2vw, 1.2rem);
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	margin: 0;
+	text-transform: uppercase;
+}
+
+.card-title-row svg {
+	color: var(--velasca-dark);
+	flex-shrink: 0;
+}
+
+.collection-slider__frame {
+	position: relative;
+	overflow: hidden;
+}
+
+.collection-slider__viewport {
+	overflow: hidden;
+	position: relative;
+}
+
+.collection-track {
+	display: flex;
+	width: 100%;
+	transition: transform 500ms ease;
+	will-change: transform;
+}
+
+.collection-card {
+	position: relative;
+	border-radius: 18px;
+	flex: 0 0 100%;
+	/* increased height for collection spotlights to better match reference */
+	min-height: clamp(40rem, 80vh, 90vh);
+	background-size: cover;
+	background-position: center;
+	text-decoration: none;
+	color: #fff;
+	transition: opacity 300ms ease;
+	filter: grayscale(0.8) brightness(0.7);
+	opacity: 0.35;
+}
+
+.collection-card.is-active {
+	filter: grayscale(0) brightness(1);
+	opacity: 1;
+}
+
+.collection-card__cta {
+	position: absolute;
+	bottom: 2rem;
+	left: 2rem;
+	right: 2rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.5rem 0;
+	border-bottom: 2px solid rgba(255, 255, 255, 0.8);
+	color: #fff;
+	font-weight: 600;
+	font-size: 0.95rem;
+	letter-spacing: 0.03em;
+}
+
+.collection-card__cta svg {
+	flex-shrink: 0;
+}
+
+
+.slider-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 54px;
+	height: 54px;
+	border-radius: 999px;
+	border: none;
+	background: rgba(255, 255, 255, 0.95);
+	box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+	color: var(--velasca-dark);
+	display: grid;
+	place-items: center;
+	cursor: pointer;
+	transition: background 200ms ease, transform 200ms ease;
+	z-index: 2;
+}
+
+.slider-nav:hover {
+	background: #fff;
+	transform: translateY(-50%) scale(1.05);
+}
+
+/* Override for a minimal, consistent chevron-only arrow like the attached design */
+.collection-slider .slider-nav {
+	/* make buttons minimal and consistent */
+	background: transparent !important;
+	box-shadow: none !important;
+	width: auto;
+	height: auto;
+	padding: 0.35rem;
+	border-radius: 6px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.collection-slider .slider-nav svg {
+	width: 22px;
+	height: 22px;
+	display: block;
+}
+
+.collection-slider .slider-nav svg path {
+	stroke: #fff !important;
+	stroke-width: 2 !important;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	vector-effect: non-scaling-stroke;
+}
+
+.collection-slider .slider-nav:hover {
+	transform: translateY(-50%) scale(1.05);
+	background: rgba(255, 255, 255, 0.04);
+}
+
+/* Keep both prev/next positioned consistently */
+.collection-slider .slider-nav--prev,
+.collection-slider .slider-nav--next {
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+/* If you prefer the circular button on larger screens, toggle this rule off. */
+
+.slider-nav--prev {
+	left: clamp(0.25rem, 2vw, 1rem);
+}
+
+.slider-nav--next {
+	right: clamp(0.25rem, 2vw, 1rem);
+}
+
+.collection-slider__frame .slider-dots {
+	position: absolute;
+	bottom: clamp(2rem, 4.5vw, 4rem);
+	left: 50%;
+	transform: translateX(-50%);
+	display: flex;
+	gap: 0.5rem;
+	margin: 0;
+	z-index: 2;
+}
+
+/* hide leftover CTA border if any markup still exists */
+.collection-card__cta {
+	display: none !important;
+}
+
+.slider-dot {
+	width: 36px;
+	height: 3px;
+	border: none;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.45);
+	padding: 0;
+	cursor: pointer;
+	transition: background 200ms ease;
+}
+
+.slider-dot.is-active {
+	background: #fff;
+}
+
+.inspiration {
+	background: var(--velasca-cream);
+}
+
+/* Reduce the top gap specifically for the inspiration section so heading sits closer */
+.inspiration {
+	padding-top: clamp(1.5rem, 3vw, 3rem);
+}
+
+.inspiration-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+}
+
+.inspiration-grid>.inspiration-card:nth-child(n + 4) {
+	grid-column: span 1;
+}
+
+.inspiration-card {
+	/* stack image + caption vertically so the title appears below the image */
+	display: flex;
+	flex-direction: column;
+	border-radius: 16px;
+	overflow: hidden;
+	text-decoration: none;
+	color: inherit;
+	transition: transform 300ms ease;
+}
+
+.inspiration-card:hover {
+	transform: translateY(-4px);
+}
+
+.inspiration-card img {
+	width: 100%;
+	/* fixed large image height so captions sit below the image */
+	height: clamp(28rem, 45vh, 40rem);
+	object-fit: cover;
+	display: block;
+}
+
+/* Centered section heading (used by the inspiration heading) */
+.section-heading.centered {
+	text-align: center;
+}
+
+.section-heading.centered h2 {
+	margin: 0 auto 1.5rem;
+	max-width: min(900px, 90%);
+}
+
+/* Ensure inspiration images show rounded corners consistently */
+.inspiration-card {
+	border-radius: 0px;
+	overflow: hidden;
+}
+
+.inspiration-card img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 0;
+	/* parent handles rounding via overflow:hidden */
+}
+
+.inspiration-card__caption {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0.85rem 0.5rem;
+	color: var(--velasca-dark);
+}
+
+.inspiration-card__caption h3 {
+	font-size: 0.95rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	margin: 0;
+}
+
+.inspiration-card__caption svg {
+	flex-shrink: 0;
+}
+
+.highlight-stories {
+	display: flex;
+	flex-direction: column;
+	/* reduced gap so highlight banners sit closer together */
+	gap: clamp(0.75rem, 2vw, 1.5rem);
+	background: var(--velasca-beige);
+	/* make this section full-bleed horizontally (no side gaps) */
+	padding-left: 0;
+	padding-right: 0;
+	padding-top: 80px;
+}
+
+.highlight-card {
+	/* make highlight cards full-bleed: image spans viewport, overlay positioned on top */
+	display: block;
+	gap: 0;
+	border-radius: 0;
+	/* remove any bottom margin so spacing is controlled by the parent gap */
+	margin-bottom: 1;
+	padding: 0;
+	background: transparent;
+	text-decoration: none;
+	color: inherit;
+	transition: transform 300ms ease;
+}
+
+.highlight-card:hover {
+	transform: translateY(-4px);
+}
+
+.highlight-card--reverse {
+	grid-template-columns: 1fr 1.3fr;
+}
+
+.highlight-card__image {
+	width: 100%;
+	display: block;
+}
+
+.highlight-card__image img {
+	/* ensure image fills horizontally and keeps a larger height on desktop */
+	border-radius: 0;
+	width: 100%;
+	height: clamp(36rem, 70vh, 90vh);
+	object-fit: cover;
+	display: block;
+}
+
+.highlight-card__body {
+	padding: clamp(1rem, 2vw, 2rem);
+}
+
+.highlight-card__body h2 {
+	font-size: clamp(2.5rem, 5vw, 4rem);
+	line-height: 1.1;
+	margin-bottom: 1.5rem;
+	font-weight: 400;
+}
+
+.highlight-card__body p {
+	font-size: 1rem;
+	line-height: 1.7;
+	color: var(--velasca-warm-gray);
+	margin-bottom: 1.5rem;
+}
+
+.text-link {
+	display: inline-block;
+	font-weight: 600;
+	font-size: 0.95rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	border-bottom: 2px solid currentColor;
+	padding-bottom: 2px;
+	transition: color 200ms ease;
+}
+
+.text-link:hover {
+	color: var(--velasca-clay);
+}
+
+.instagram-feed {
+	background: #fff;
+	padding: var(--section-spacing) var(--container-padding);
+}
+
+.instagram-heading .text-link {
+	margin-top: 0.5rem;
+	font-size: 0.75rem;
+}
+
+.instagram-grid {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.instagram-card {
+	position: relative;
+	border-radius: 18px;
+	overflow: hidden;
+	aspect-ratio: 1;
+	display: block;
+	transition: transform 300ms ease;
+}
+
+.instagram-card img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 300ms ease;
+}
+
+.instagram-card:hover img {
+	transform: scale(1.05);
+}
+
+.newsletter-section {
+	position: relative;
+	padding: var(--section-spacing) var(--container-padding);
+	background-size: cover;
+	background-position: center;
+	isolation: isolate;
+}
+
+.newsletter-section::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(255, 255, 255, 0.85);
+	backdrop-filter: blur(6px);
+	z-index: 0;
+}
+
+.newsletter-layout {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+	gap: clamp(2rem, 4vw, 4rem);
+	align-items: stretch;
+}
+
+.newsletter-form {
+	background: rgba(255, 255, 255, 0.95);
+	border-radius: 24px;
+	padding: clamp(1.5rem, 4vw, 3rem);
+	box-shadow: 0 25px 70px rgba(0, 0, 0, 0.08);
+}
+
+.newsletter-form h2 {
+	font-size: clamp(2rem, 4vw, 3.5rem);
+	margin-bottom: 1rem;
+}
+
+.newsletter-form p {
+	color: var(--velasca-warm-gray);
+}
+
+.newsletter-inline-form {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-block: 1.5rem;
+	border: 1px solid var(--velasca-border);
+	border-radius: 999px;
+	background: #fff;
+	padding: 0.5rem 0.5rem 0.5rem 1rem;
+}
+
+.newsletter-inline-form input {
+	flex: 1;
+	border: none;
+	font-size: 1rem;
+	font-family: inherit;
+	background: transparent;
+	outline: none;
+}
+
+.newsletter-inline-form button {
+	border: none;
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	background: var(--velasca-dark);
+	color: #fff;
+	display: grid;
+	place-items: center;
+	cursor: pointer;
+	transition: background 200ms ease, transform 200ms ease;
+}
+
+/* 
+   MOBILE RESPONSIVE ADDITIONS 
+*/
+@media (max-width: 900px) {
+	.newsletter-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 768px) {
+	.discovery-grid {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 0.75rem;
+	}
+
+	.inspiration-grid {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 0.75rem;
+	}
+}
+
+@media (max-width: 500px) {
+
+	/* More spacing for mobile */
+	.discovery,
+	.inspiration {
+		padding-top: 2rem;
+		padding-bottom: 2rem;
+	}
+
+	.discovery-grid {
+		grid-template-columns: 1fr;
+		/* Single column on very small screens */
+	}
+
+	.inspiration-grid {
+		grid-template-columns: 1fr;
+	}
+}

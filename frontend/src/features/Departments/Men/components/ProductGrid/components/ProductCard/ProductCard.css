@@ -1,0 +1,93 @@
+.product-card {
+  background: transparent;
+}
+
+.product-image {
+  pointer-events: auto;
+}
+
+.product-image img {
+  width: calc(100% + 10px) !important;
+  height: 340px !important;
+  object-fit: cover;
+  margin-left: -4px;
+  margin-right: -4px;
+  display: block;
+}
+
+.product-meta {
+  margin-top: 10px;
+  gap: 8px;
+  min-height: 28px;
+}
+
+.product-swatches {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #d1d1d1;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+  padding: 0;
+}
+
+.swatch.active {
+  border-color: #1d1d1d;
+  transform: scale(1.05);
+}
+
+.options-label {
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  color: #6b6b6b;
+  text-transform: uppercase;
+  margin-left: 6px;
+}
+
+.product-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1d1d1d;
+}
+
+.product-title-link {
+  color: inherit;
+}
+
+.product-title-link:hover {
+  text-decoration: underline;
+}
+
+.product-price {
+  font-size: 13px;
+  color: #4a4a4a;
+}
+
+.price-strong {
+  font-weight: 600;
+}
+
+.compare-at {
+  margin-left: 8px;
+  color: #9b9b9b;
+  text-decoration: line-through;
+  font-size: 12px;
+}
+
+.card-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #f5f5f5;
+  color: #333;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}

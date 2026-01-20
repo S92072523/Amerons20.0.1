@@ -1,0 +1,110 @@
+/* Styles for MenDropdown component (dedicated) */
+.men-dropdown-root {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+.men-dropdown-inner {
+  width: 100%;
+  padding: 0 50px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.men-dropdown-col {
+  flex: 1;
+  min-width: 300px;
+}
+.men-dropdown-col.first { min-width: 350px; }
+.men-dropdown-title,
+.men-dropdown-link,
+.men-dropdown-list {
+  font-family: "GT America", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 14px;
+  color: #1e372f;
+  text-align: left;
+}
+.men-dropdown-images {
+  flex: 2;
+  display: flex;
+  gap: 30px;
+  justify-content: flex-start;
+}
+.men-dropdown-image-container { flex: 1; }
+.men-dropdown-image-box { height: 400px; }
+.men-dropdown-image-box img { object-fit: cover; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px 80px;
+  background-color: #fff;
+}
+
+.left-section {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  flex: 1;
+}
+
+.column h4 {
+  font-size: 13px;
+  color: #333;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+/* Inline list items */
+.column ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.column ul li {
+  color: #555;
+  font-size: 12px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  white-space: nowrap; /* keep each item in one line */
+}
+
+.column ul li:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.right-section {
+  flex: 1;
+  text-align: right;
+}
+
+.right-section img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 4px;
+}
+
+.caption {
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 10px;
+  color: #000;
+  font-weight: bold;
+}

@@ -1,0 +1,265 @@
+.footer-container {
+  background-color: #fff;
+  color: #000;
+  font-size: 0.9rem;
+  border-top: 1px solid #eee;
+  padding-top: 5px;
+  position: relative;
+}
+
+.footer-container h6 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.footer-container a {
+  color: #000;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.footer-container a:hover {
+  text-decoration: underline;
+}
+
+/* Top section */
+.footer-top {
+  padding: 48px 0 32px;
+}
+
+/* Ensure footer columns align to the top */
+.footer-top .row {
+  align-items: flex-start;
+}
+
+.footer-inner h6 {
+  font-weight: 700;
+  color: #222;
+  font-size: 0.95rem;
+  margin-bottom: 0.9rem;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-list a,
+.footer-list a:visited {
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+}
+
+.store-and-news .store-block {
+  margin-bottom: 1.25rem;
+}
+
+.store-image {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+}
+
+.store-links .btn {
+  font-size: 0.85rem;
+  padding: 6px 10px;
+}
+
+.newsletter-form {
+  display: flex;
+  width: 480px;
+  max-width: 520px; /* increased max width for larger column */
+  gap: 0;
+}
+
+.newsletter-input {
+  flex: 1;
+  border: none;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+.newsletter-btn {
+  background: none;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #222;
+}
+
+.social-icons a {
+  color: #222;
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  border-top: 1px solid #eaeaea;
+  padding: 20px 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.footer-links a {
+  color: #666;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Vertical divider line */
+.footer-divider {
+  width: 1px;
+  background-color: #e6e6e6; /* subtle divider */
+  align-self: stretch;
+  margin: 0 12px;
+  min-height: 40px; /* ensure visible on short columns */
+  border-radius: 1px;
+}
+
+/* Newsletter styling */
+.newsletter-text {
+  margin-bottom: 0.75rem; /* reduced spacing */
+  font-size: 0.88rem; /* slightly smaller */
+}
+
+.newsletter-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  height: 46px; /* slightly taller to match larger input */
+  width: 100%;
+  max-width: 480px; /* wider to fill larger column */
+  border-color: #000;
+}
+
+.newsletter-input {
+  flex: 1;
+  min-width: 0; /* prevent placeholder/input clipping */
+  border: none;
+  outline: none;
+  font-size: 0.875rem; /* slightly smaller */
+  padding: 8px 12px; /* tighter padding */
+  background: transparent;
+} 
+
+.newsletter-btn {
+  background: none;
+  border: none;
+  padding: 0 12px; /* reduced padding */
+  font-size: 1.05rem; /* slightly smaller icon */
+  color: #000;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  color: #555;
+}
+
+/* Horizontal social icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #000;
+  font-size: 1.3rem;
+  transition: opacity 0.3s ease;
+}
+
+.social-icons a:hover {
+  opacity: 0.7;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  border-top: 1px solid #eaeaea;
+  padding: 20px 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Scroll button */
+.scroll-top {
+  background: #f5f5f5;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: background 0.3s ease;
+}
+
+.scroll-top:hover {
+  background: #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer-divider {
+    display: none;
+  }
+
+  .footer-container .col-lg-2,
+  .footer-container .col-lg-3 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+/* On large screens give resources a subtle right border and slightly more room for NEWSLETTER */
+@media (min-width: 992px) {
+  .footer-inner .resources-col {
+    border-right: 1px solid #e9e9e9;
+    padding-right: 1rem;
+  }
+
+  .footer-inner .store-and-news {
+    padding-left: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .newsletter-box {
+    max-width: 100%;
+  }
+
+  .newsletter-form {
+    max-width: 100%;
+  }
+
+  /* Stack columns vertically on mobile */
+  .footer-container .col-lg-2,
+  .footer-container .col-lg-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 2rem;
+    /* Add spacing between sections */
+  }
+}

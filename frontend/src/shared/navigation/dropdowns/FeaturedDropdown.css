@@ -1,0 +1,10 @@
+/* Styles for FeaturedDropdown component (dedicated) */
+.featured-dropdown-root { width:100vw; margin:0; padding:0; }
+.featured-dropdown-inner { width:100%; padding:0 50px; box-sizing:border-box; display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; }
+.featured-dropdown-col { flex:1; min-width:300px; }
+.featured-dropdown-col.first { min-width:350px; }
+.featured-dropdown-title, .featured-dropdown-link, .featured-dropdown-list { font-family: "GT America", sans-serif; font-weight:400; font-size:13px; line-height:14px; color:#1e372f; text-align:left; }
+.featured-dropdown-images { flex:2; display:flex; justify-content:flex-start; gap:30px; }
+.featured-dropdown-image-container { flex:1; }
+.featured-dropdown-image-box { height:400px; }
+.featured-dropdown-image-box img { object-fit:cover; }

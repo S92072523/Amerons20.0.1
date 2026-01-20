@@ -1,0 +1,20 @@
+﻿.tabletop-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0; /* Remove all padding */
+}
+
+/* Then add padding only where needed */
+.product-grid {
+  padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+  .tabletop-page {
+    padding: 0;
+  }
+  
+  .product-grid {
+    padding: 0 15px;
+  }
+}

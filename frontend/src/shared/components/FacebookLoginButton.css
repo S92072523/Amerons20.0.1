@@ -1,0 +1,44 @@
+.facebook-login-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.facebook-custom-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid #1b74e4;
+  background: #1b74e4;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  color: #ffffff;
+  font-family: inherit;
+  box-shadow: 0 2px 6px rgba(27, 116, 228, 0.25);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.facebook-custom-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(27, 116, 228, 0.35);
+}
+
+.facebook-custom-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.facebook-icon {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+}
+
+.facebook-btn-text {
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+}

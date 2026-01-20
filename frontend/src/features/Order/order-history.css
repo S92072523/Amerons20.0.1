@@ -1,0 +1,255 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+.order-history-page {
+  display: flex;
+  justify-content: center;
+  padding: 60px 24px 120px;
+  background: #fff;
+  color: #2f2f2f;
+  font-family: "Poppins", sans-serif;
+}
+
+.cart-container {
+  /* Reusing name but independent definition */
+  width: 100%;
+  max-width: 1400px;
+}
+
+.cart-title {
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  /* Adjusted for this page */
+}
+
+/* Order Header specific styles */
+.order-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.order-history-eyebrow {
+  color: #666;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.order-history-sub {
+  color: #666;
+  font-size: 14px;
+}
+
+.order-history-back {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.order-history-back:hover {
+  background: #f9f9f9;
+}
+
+/* Table layouts similar to Cart but independent */
+.cart-table-head {
+  display: grid;
+  grid-template-columns: 2.6fr 0.9fr 0.9fr 0.9fr;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #3d3d3d;
+  border-bottom: 1px solid #dcdcdc;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 2.6fr 0.9fr 0.9fr 0.9fr;
+  align-items: flex-start;
+  padding: 24px 0;
+  border-bottom: 1px solid #e7e7e7;
+  gap: 16px;
+}
+
+.cart-product {
+  display: flex;
+  /*flex-direction: column;*/
+  /* Stack chip and info */
+  gap: 18px;
+}
+
+.order-status-chip {
+  display: inline-block;
+  background: #eee;
+  padding: 4px 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: fit-content;
+}
+
+.cart-product-info h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.cart-meta {
+  margin: 0;
+  font-size: 12px;
+  color: #6a6a6a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+}
+
+.cart-stock {
+  margin: 10px 0 8px;
+  font-size: 13px;
+  color: #2f2f2f;
+}
+
+.cart-links {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  margin-top: 10px;
+  padding-left: 13.2px;
+}
+
+.cart-links button,
+.cart-links a {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #2f2f2f;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.cart-price,
+.cart-total {
+  font-size: 14px;
+  color: #2f2f2f;
+  align-self: flex-start;
+  padding-top: 30px;
+  /* Align with content roughly */
+}
+
+/* Reuse cart-qty class name for consistency but style for text */
+.cart-qty {
+  display: flex;
+  flex-direction:row;
+  color: #2f2f2f;
+  align-self: flex-start;
+  padding-top: 30px;
+  border: none;
+}
+
+.cart-qty small {
+  color: #888;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.order-history-empty {
+  text-align: center;
+  padding: 60px 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.order-history-empty h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+
+.order-history-empty p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.lookup-submit {
+  background: #1f3b2d;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.order-summary-panel {
+  margin-top: 40px;
+  background: #f9f9f9;
+  padding: 30px;
+  max-width: 400px;
+  margin-left: auto;
+  border-radius: 4px;
+}
+
+.order-summary-panel div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.order-summary-panel div:last-child {
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cart-table-head {
+    display: none;
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cart-price,
+  .cart-qty,
+  .cart-total {
+    padding-top: 0;
+    font-weight: 600;
+  }
+
+  .cart-price::before {
+    content: "Subtotal: ";
+    font-weight: 400;
+    color: #666;
+  }
+
+  .cart-total::before {
+    content: "Total: ";
+    font-weight: 400;
+    color: #666;
+  }
+
+  .order-history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .order-history-back {
+    width: 100%;
+  }
+}

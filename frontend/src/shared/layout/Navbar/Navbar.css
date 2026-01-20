@@ -1,0 +1,89 @@
+.top-navbar {
+  width: 100%;
+  font-family: "Arial", sans-serif;
+  position: relative;
+  background: white;
+}
+
+.navbar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+  position: relative;
+  height: 80px;
+  /* Force a height to ensure vertical alignment */
+}
+
+.navbar-strip {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: none;
+  font-size: 12px;
+  color: #9aa3a8;
+  padding: 4px 24px;
+  line-height: 1;
+  margin-top: 10px;
+}
+
+.navbar-strip .shipping-text {
+  font-size: 12px;
+  color: #9aa3a8;
+}
+
+.navbar-strip .shipping-text em {
+  font-style: italic;
+  color: #7f8a8f;
+}
+
+.navbar-strip .top-links {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.navbar-strip .small-link {
+  color: #9aa3a8;
+  text-decoration: none !important;
+}
+
+.navbar-strip .small-link:hover {
+  text-decoration: none !important;
+  color: #8aa0b0;
+}
+
+.navbar-strip a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.navbar-strip .sep {
+  color: #e6e6e6;
+  margin: 0 8px;
+}
+
+.navbar-strip .orders .phone {
+  color: #6b93b8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar-strip .orders .phone:hover {
+  text-decoration: none !important;
+  color: #5f87a6;
+}
+
+@media (max-width: 992px) {
+  .navbar-top {
+    padding: 10px 15px;
+    /* Reduced padding */
+    height: 60px;
+    /* Compact height on mobile */
+  }
+
+  .navbar-strip {
+    display: none;
+  }
+}
